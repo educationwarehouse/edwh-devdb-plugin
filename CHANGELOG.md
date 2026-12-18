@@ -2,6 +2,13 @@
 
 <!--next-version-placeholder-->
 
+## v0.7.5 (2026-12-18)
+
+### Build
+* **python:** support Python 3.15
+* move release config from python-semantic-release to vommit
+* support Python 3.14
+
 ## v0.7.4 (2026-09-24)
 
 ### Fix
